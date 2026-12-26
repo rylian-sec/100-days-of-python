@@ -37,8 +37,11 @@ Your variable names `home_city` and `pet_name` are clear and follow Python's sty
 ## Questions to think about
 
 1. In exercise 3, what would each glass hold if you skipped `glass3` and wrote only `glass1 = glass2` and then `glass2 = glass1`? Work it out on paper first, then try it.
+   1. **My Answer:** If I skip glass3 and only use `glass1 = glass2` and then `glass2 = glass 1`, both glasses would contain juice and the milk would disappear.
 2. In the band name generator, what do you expect to see if the user presses Enter without typing anything? Try it. Why doesn't Python report an error? (Handling this is coming later in the course.)
+   1. **My Answer:** I would expect that the input would then be blank, resulting in the potential band name also being blank. Python doesn't report an error, because there are no guardrails in the code to require a response that contains characters.
 3. `print()` moves to a new line after its text, but `input()` leaves the cursor right after its prompt. Where in your project did you have to account for that?
+   1. **My Answer:** I accounted for that at the end of each input request by adding the `\n`. I also added one at the beginning for the pet_name `input()` request and both `print()` lines so that everything wouldn't come up as a giant wall of text.
 
 ## Concepts to revisit
 
