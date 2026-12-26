@@ -9,6 +9,6 @@
 # the rest.
 
 print("\nWelcome to the Band Name Generator!\n")
-home_city = input("\nWhat city did you grow up in?\n")
+home_city = input("What city did you grow up in?\n")
 pet_name = input("\nWhat is the name of your first pet?\n")
 print("\nGreat! Your band could be named " + home_city + " " + pet_name + "!")
